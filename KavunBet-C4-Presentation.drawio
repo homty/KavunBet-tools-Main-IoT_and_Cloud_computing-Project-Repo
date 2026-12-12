@@ -1,0 +1,503 @@
+<mxfile host="app.diagrams.net" agent="Codex" compressed="false" pages="2">
+  <diagram name="System Context" id="bJJWz5cJpoQOfT9rFanb">
+    <mxGraphModel dx="3334" dy="2174" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1740" pageHeight="1370" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object label="KavunBet Tools" c4Name="KavunBet Tools" c4Type="DiagramTitle" c4Description="System context" id="title">
+          <mxCell parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=38;fontColor=#102F50;fontStyle=1;" vertex="1">
+            <mxGeometry height="49" width="1340" x="40" y="49" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="chapter" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#095FB3;fontStyle=1;" value="C4   /   01" vertex="1">
+          <mxGeometry height="29" width="360" x="1340" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="view" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=28;fontColor=#102F50;fontStyle=1;" value="System context" vertex="1">
+          <mxGeometry height="43" width="370" x="1330" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="rule" parent="1" style="rounded=0;fillColor=#CCD9E7;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="1660" x="40" y="130" as="geometry" />
+        </mxCell>
+        <object label="&lt;div style=&quot;font-size:24px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Math Developer&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:18px;line-height:1.2;color:#BDD8F2;padding-top:4px;&quot;&gt;&lt;b&gt;Person&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Configures optimizations and&lt;br&gt;compares mathematical results.&lt;/div&gt;" c4Name="Math Developer" c4Type="Person" c4Technology="" c4Description="Configures optimizations and compares mathematical results." id="ctx-dev">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=20;fontFamily=Arial;fontColor=#FFFFFF;fontSize=19;fillColor=#102F50;strokeColor=#102F50;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=52;" vertex="1">
+            <mxGeometry height="158" width="320" x="40" y="239" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="ctx-dev-head" parent="ctx-dev" style="ellipse;html=1;fillColor=#102F50;strokeColor=#FFFFFF;strokeWidth=4;movable=0;resizable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="130" y="-42" as="geometry" />
+        </mxCell>
+        <object label="&lt;div style=&quot;font-size:24px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Product Owner&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:18px;line-height:1.2;color:#BDD8F2;padding-top:4px;&quot;&gt;&lt;b&gt;Person&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Reviews slot statistics and&lt;br&gt;approves or rejects each run.&lt;/div&gt;" c4Name="Product Owner" c4Type="Person" c4Technology="" c4Description="Reviews slot statistics and approves or rejects each run." id="ctx-owner">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=20;fontFamily=Arial;fontColor=#FFFFFF;fontSize=19;fillColor=#102F50;strokeColor=#102F50;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=52;" vertex="1">
+            <mxGeometry height="158" width="320" x="40" y="571" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="ctx-owner-head" parent="ctx-owner" style="ellipse;html=1;fillColor=#102F50;strokeColor=#FFFFFF;strokeWidth=4;movable=0;resizable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="130" y="-42" as="geometry" />
+        </mxCell>
+        <object label="&lt;div style=&quot;font-size:31px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;KavunBet Tools&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.2;color:#D6EBFF;padding-top:4px;&quot;&gt;&lt;b&gt;Software System&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:21px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Runs optimization, simulation and book&lt;br&gt;generation jobs in Azure. Retains inputs,&lt;br&gt;versions and results for repeatable runs.&lt;/div&gt;" c4Name="KavunBet Tools" c4Type="Software System" c4Technology="" c4Description="Runs optimization, simulation and book generation jobs in Azure. Retains inputs, versions and results for repeatable runs." id="ctx-platform">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontColor=#FFFFFF;fontSize=21;fillColor=#105EAF;strokeColor=#105EAF;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=20;" vertex="1">
+            <mxGeometry height="258" width="444" x="646" y="355" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:25px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Raspberry Pi 4 monitor&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:18px;line-height:1.2;color:#BFEDE6;padding-top:4px;&quot;&gt;&lt;b&gt;Software System&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Checks service health, retries&lt;br&gt;alerts and relays the owner’s&lt;br&gt;decision to KavunBet Tools.&lt;/div&gt;" c4Name="Raspberry Pi 4 monitor" c4Type="Software System" c4Technology="" c4Description="Checks service health, retries alerts and relays the owner’s decision to KavunBet Tools." id="ctx-pi">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontColor=#FFFFFF;fontSize=19;fillColor=#006C67;strokeColor=#006C67;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=20;" vertex="1">
+            <mxGeometry height="258" width="336" x="1364" y="355" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:25px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Telegram&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:18px;line-height:1.2;color:#E1E9F4;padding-top:4px;&quot;&gt;&lt;b&gt;Software System&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Shows job updates and run&lt;br&gt;summaries with Approve and&lt;br&gt;Reject buttons. Sends alerts.&lt;/div&gt;" c4Name="Telegram" c4Type="Software System" c4Technology="" c4Description="Shows job updates and run summaries with Approve and Reject buttons. Sends alerts." id="ctx-telegram">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontColor=#FFFFFF;fontSize=19;fillColor=#485972;strokeColor=#485972;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=20;" vertex="1">
+            <mxGeometry height="174" width="336" x="1364" y="851" as="geometry" />
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Job completion or failure" c4Technology="Run ID and failure reason" label="&lt;div style=&quot;font-size:19px;color:#00756E;&quot;&gt;&lt;b&gt;Job completion or failure&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:18px;color:#465F77;&quot;&gt;Run ID and failure reason&lt;/div&gt;" id="ctx-dev-updates">
+          <mxCell edge="1" parent="1" source="ctx-telegram" style="edgeStyle=none;noEdgeStyle=1;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.7586206896551724;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="ctx-dev">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="464.5" as="offset" />
+              <Array as="points">
+                <mxPoint x="16" y="983" />
+                <mxPoint x="16" y="318" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Review pending run • RTP and volatility" c4Technology="Approve or Reject in Telegram" label="&lt;div style=&quot;font-size: 19px; color: rgb(0, 117, 110);&quot;&gt;&lt;b&gt;Review pending run (RTP and volatility)&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 18px; color: rgb(70, 95, 119);&quot;&gt;Approve or Reject in Telegram&lt;/div&gt;" id="ctx-owner-updates">
+          <mxCell edge="1" parent="1" source="ctx-telegram" style="edgeStyle=none;noEdgeStyle=1;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;startArrow=block;startFill=1;startSize=9;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.22413793103448276;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;" target="ctx-owner">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="108.5" as="offset" />
+              <Array as="points">
+                <mxPoint x="200" y="890" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:24px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;System Administrator&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:18px;line-height:1.2;color:#BDD8F2;padding-top:4px;&quot;&gt;&lt;b&gt;Person&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Investigates failed jobs and&lt;br&gt;service interruptions.&lt;/div&gt;" c4Name="System Administrator" c4Type="Person" c4Technology="" c4Description="Investigates failed jobs and service interruptions." id="ctx-admin">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=20;fontFamily=Arial;fontColor=#FFFFFF;fontSize=19;fillColor=#102F50;strokeColor=#102F50;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=52;" vertex="1">
+            <mxGeometry height="174" width="344" x="696" y="1130" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="ctx-admin-head" parent="ctx-admin" style="ellipse;html=1;fillColor=#102F50;strokeColor=#FFFFFF;strokeWidth=4;movable=0;resizable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="142" y="-42" as="geometry" />
+        </mxCell>
+        <object c4Type="Relationship" c4Description="Submits jobs and inspects results" c4Technology="Web interface" label="&lt;div style=&quot;font-size:18px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Submits jobs and&lt;br&gt;inspects results&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;Web interface&lt;/div&gt;" id="ctx-r1">
+          <mxCell edge="1" parent="1" source="ctx-dev" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;entryX=0;entryY=0.244186;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="ctx-platform">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-90" as="offset" />
+              <Array as="points">
+                <mxPoint x="566" y="318" />
+                <mxPoint x="566" y="418" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Reviews job and usage metrics" c4Technology="Web interface" label="&lt;div style=&quot;font-size:18px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Reviews job and&lt;br&gt;usage metrics&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;Web interface&lt;/div&gt;" id="ctx-r2">
+          <mxCell edge="1" parent="1" source="ctx-owner" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;entryX=0;entryY=0.755814;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="ctx-platform">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-90" as="offset" />
+              <Array as="points">
+                <mxPoint x="566" y="650" />
+                <mxPoint x="566" y="550" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Publishes job outcomes" c4Technology="MQTT over TLS" label="&lt;div style=&quot;font-size:18px;line-height:1.2;color:#00756E;padding-top:0px;&quot;&gt;&lt;b&gt;Publishes job outcomes&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;MQTT over TLS&lt;/div&gt;" id="ctx-r5">
+          <mxCell edge="1" parent="1" source="ctx-platform" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.228682;entryX=0;entryY=0.228682;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="ctx-pi">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Checks health, fetches runs and sends decisions" c4Technology="" label="&lt;div style=&quot;font-size:18px;line-height:1.2;color:#00756E;padding-top:0px;&quot;&gt;&lt;b&gt;Checks health, fetches&lt;br&gt;runs and sends decisions&lt;/b&gt;&lt;/div&gt;" id="ctx-r8">
+          <mxCell edge="1" parent="1" source="ctx-pi" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.771318;entryX=1;entryY=0.771318;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;dashed=1;dashPattern=5 4;" target="ctx-platform">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Sends updates and polls for decisions" c4Technology="Telegram Bot API" label="&lt;div style=&quot;font-size:18px;line-height:1.2;color:#00756E;padding-top:0px;&quot;&gt;&lt;b&gt;Sends updates and&lt;br&gt;polls for decisions&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;Telegram Bot API&lt;/div&gt;" id="ctx-r7">
+          <mxCell edge="1" parent="1" source="ctx-pi" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="ctx-telegram">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Service outages and job failures" c4Technology="" label="&lt;div style=&quot;font-size:19px;color:#00756E;&quot;&gt;&lt;b&gt;Service outages and job failures&lt;/b&gt;&lt;/div&gt;" id="ctx-r9">
+          <mxCell edge="1" parent="1" source="ctx-telegram" style="edgeStyle=none;noEdgeStyle=1;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="ctx-admin">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-96" as="offset" />
+              <Array as="points">
+                <mxPoint x="1532" y="1217" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="key-line" parent="1" style="rounded=0;fillColor=#CCD9E7;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="478" x="40" y="1132" as="geometry" />
+        </mxCell>
+        <mxCell id="key" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=21;fontColor=#102F50;fontStyle=1;" value="Diagram key" vertex="1">
+          <mxGeometry height="34" width="250" x="40" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="key-fill-person" parent="1" style="rounded=0;fillColor=#102F50;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="40" y="1211" as="geometry" />
+        </mxCell>
+        <mxCell id="key-desc-person" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#465F77;fontStyle=0;" value="Person" vertex="1">
+          <mxGeometry height="30" width="215" x="72" y="1206" as="geometry" />
+        </mxCell>
+        <mxCell id="key-fill-app" parent="1" style="rounded=0;fillColor=#105EAF;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="294" y="1211" as="geometry" />
+        </mxCell>
+        <mxCell id="key-desc-app" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#465F77;fontStyle=0;" value="KavunBet Tools" vertex="1">
+          <mxGeometry height="30" width="215" x="326" y="1206" as="geometry" />
+        </mxCell>
+        <mxCell id="key-fill-pi" parent="1" style="rounded=0;fillColor=#006C67;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="40" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="key-desc-pi" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#465F77;fontStyle=0;" value="Independent monitor" vertex="1">
+          <mxGeometry height="30" width="215" x="72" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="key-fill-ext" parent="1" style="rounded=0;fillColor=#485972;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="294" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="key-desc-ext" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#465F77;fontStyle=0;" value="External service" vertex="1">
+          <mxGeometry height="30" width="215" x="326" y="1255" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Container Diagram" id="NE731BjpTslnNCyQ_Jmk">
+    <mxGraphModel dx="3334" dy="2174" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="2220" pageHeight="1660" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object label="KavunBet Tools" c4Name="KavunBet Tools" c4Type="DiagramTitle" c4Description="Container diagram" id="title">
+          <mxCell parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=38;fontColor=#102F50;fontStyle=1;" vertex="1">
+            <mxGeometry height="49" width="1820" x="40" y="47" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="chapter" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#095FB3;fontStyle=1;" value="C4   /   02" vertex="1">
+          <mxGeometry height="29" width="360" x="1820" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="view" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=28;fontColor=#102F50;fontStyle=1;" value="Container diagram" vertex="1">
+          <mxGeometry height="43" width="370" x="1810" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="rule" parent="1" style="rounded=0;fillColor=#CCD9E7;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="2140" x="40" y="130" as="geometry" />
+        </mxCell>
+        <object label="" c4Type="SystemScopeBoundary" c4Name="KavunBet Tools" c4Description="The React app runs in the browser. Azure hosts the backend, compute services and storage." id="boundary">
+          <mxCell parent="1" style="rounded=1;arcSize=24;absoluteArcSize=1;dashed=1;dashPattern=6 4;fillColor=#F5F9FE;strokeColor=#769ABD;strokeWidth=1.5;html=1;container=0;" vertex="1">
+            <mxGeometry height="958" width="1750" x="430" y="166" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="boundary-name" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=22;fontColor=#095FB3;fontStyle=1;" value="KavunBet Tools" vertex="1">
+          <mxGeometry height="32" width="1694" x="458" y="181" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary-note" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#465F77;fontStyle=0;" value="The React app runs in the browser. Azure hosts the backend, compute services and storage." vertex="1">
+          <mxGeometry height="26" width="1694" x="458" y="213" as="geometry" />
+        </mxCell>
+        <object label="" c4Type="SystemScopeBoundary" c4Name="Raspberry Pi 4" c4Description="The Pi initiates all network connections." id="pi-scope">
+          <mxCell parent="1" style="rounded=1;arcSize=24;absoluteArcSize=1;dashed=1;dashPattern=6 4;fillColor=#F0FAF8;strokeColor=#55A69F;strokeWidth=1.5;html=1;container=0;" vertex="1">
+            <mxGeometry height="322" width="822" x="1358" y="1258" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="pi-scope-name" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=22;fontColor=#00756E;fontStyle=1;" value="Raspberry Pi 4" vertex="1">
+          <mxGeometry height="32" width="402" x="1750" y="1273" as="geometry" />
+        </mxCell>
+        <mxCell id="pi-scope-note" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#465F77;fontStyle=0;" value="The Pi initiates all network connections." vertex="1">
+          <mxGeometry height="26" width="402" x="1750" y="1305" as="geometry" />
+        </mxCell>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Math Developer&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#BDD8F2;padding-top:4px;&quot;&gt;&lt;b&gt;Person&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Sets job parameters and&lt;br&gt;compares results.&lt;/div&gt;" c4Name="Math Developer" c4Type="Person" c4Technology="" c4Description="Sets job parameters and compares results." id="con-dev">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=20;fontFamily=Arial;fontColor=#FFFFFF;fontSize=17;fillColor=#102F50;strokeColor=#102F50;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=52;" vertex="1">
+            <mxGeometry height="150" width="260" x="40" y="288" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="con-dev-head" parent="con-dev" style="ellipse;html=1;fillColor=#102F50;strokeColor=#FFFFFF;strokeWidth=4;movable=0;resizable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="100" y="-42" as="geometry" />
+        </mxCell>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Product Owner&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#BDD8F2;padding-top:4px;&quot;&gt;&lt;b&gt;Person&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Reviews RTP and volatility,&lt;br&gt;then decides in Telegram.&lt;/div&gt;" c4Name="Product Owner" c4Type="Person" c4Technology="" c4Description="Reviews RTP and volatility, then decides in Telegram." id="con-owner">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=20;fontFamily=Arial;fontColor=#FFFFFF;fontSize=17;fillColor=#102F50;strokeColor=#102F50;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=52;" vertex="1">
+            <mxGeometry height="150" width="260" x="40" y="780" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="con-owner-head" parent="con-owner" style="ellipse;html=1;fillColor=#102F50;strokeColor=#FFFFFF;strokeWidth=4;movable=0;resizable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="100" y="-42" as="geometry" />
+        </mxCell>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Web application&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#D6EBFF;padding-top:4px;&quot;&gt;&lt;b&gt;React  /  Browser&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Submits and cancels jobs, tracks&lt;br&gt;progress and compares results&lt;br&gt;from reel and book files.&lt;/div&gt;" c4Name="Web application" c4Type="Container" c4Technology="React  /  Browser" c4Description="Submits and cancels jobs, tracks progress and compares results from reel and book files." id="con-front">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontColor=#FFFFFF;fontSize=17;fillColor=#105EAF;strokeColor=#105EAF;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=20;" vertex="1">
+            <mxGeometry height="174" width="310" x="468" y="266" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#113D6F;padding-top:0px;&quot;&gt;&lt;b&gt;Artifact store&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#25588A;padding-top:4px;&quot;&gt;&lt;b&gt;Azure Blob Storage&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#113D6F;padding-top:11px;&quot;&gt;Stores input files, generated reel&lt;br&gt;and book CSVs, and reports.&lt;/div&gt;" c4Name="Artifact store" c4Type="Container" c4Technology="Azure Blob Storage" c4Description="Stores input files, generated reel and book CSVs, and reports." id="con-blob">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=12;fontFamily=Arial;fontColor=#113D6F;fontSize=17;fillColor=#DBEBFE;strokeColor=#6192C7;strokeWidth=1.6;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;" vertex="1">
+            <mxGeometry height="174" width="310" x="935" y="530" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Optimizer Worker&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#D6EBFF;padding-top:4px;&quot;&gt;&lt;b&gt;Azure Container Apps Jobs&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Searches for reel configurations,&lt;br&gt;evaluates results and runs jobs&lt;br&gt;with the selected engine.&lt;/div&gt;" c4Name="Optimizer Worker" c4Type="Container" c4Technology="Azure Container Apps Jobs" c4Description="Searches for reel configurations, evaluates results and runs jobs with the selected engine." id="con-worker">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontColor=#FFFFFF;fontSize=17;fillColor=#105EAF;strokeColor=#105EAF;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=20;" vertex="1">
+            <mxGeometry height="174" width="310" x="1402" y="530" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;MQTT broker&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#D6EBFF;padding-top:4px;&quot;&gt;&lt;b&gt;Eclipse Mosquitto&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Runs on Azure Container&lt;br&gt;Apps and routes job events&lt;br&gt;to the Pi.&lt;/div&gt;" c4Name="MQTT broker" c4Type="Container" c4Technology="Eclipse Mosquitto" c4Description="Runs on Azure Container Apps and routes job events to the Pi." id="con-mqtt">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontColor=#FFFFFF;fontSize=17;fillColor=#105EAF;strokeColor=#105EAF;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=20;" vertex="1">
+            <mxGeometry height="174" width="275" x="1869" y="530" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Nginx&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#D6EBFF;padding-top:4px;&quot;&gt;&lt;b&gt;API gateway&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Terminates TLS, limits requests&lt;br&gt;and routes login and API traffic.&lt;/div&gt;" c4Name="Nginx" c4Type="Container" c4Technology="API gateway" c4Description="Terminates TLS, limits requests and routes login and API traffic." id="con-gateway">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontColor=#FFFFFF;fontSize=17;fillColor=#105EAF;strokeColor=#105EAF;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=20;" vertex="1">
+            <mxGeometry height="154" width="310" x="468" y="550" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Go Auth Service&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#D6EBFF;padding-top:4px;&quot;&gt;&lt;b&gt;Go  /  Azure Container Apps&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Registers users, verifies logins and&lt;br&gt;issues signed access tokens.&lt;/div&gt;" c4Name="Go Auth Service" c4Type="Container" c4Technology="Go  /  Azure Container Apps" c4Description="Registers users, verifies logins and issues signed access tokens." id="con-auth">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontColor=#FFFFFF;fontSize=17;fillColor=#105EAF;strokeColor=#105EAF;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=20;" vertex="1">
+            <mxGeometry height="174" width="310" x="935" y="266" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#113D6F;padding-top:0px;&quot;&gt;&lt;b&gt;User store&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#25588A;padding-top:4px;&quot;&gt;&lt;b&gt;PostgreSQL&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#113D6F;padding-top:11px;&quot;&gt;Stores registered users,&lt;br&gt;roles and password hashes.&lt;/div&gt;" c4Name="User store" c4Type="Container" c4Technology="PostgreSQL" c4Description="Stores registered users, roles and password hashes." id="con-users">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=12;fontFamily=Arial;fontColor=#113D6F;fontSize=17;fillColor=#DBEBFE;strokeColor=#6192C7;strokeWidth=1.6;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;" vertex="1">
+            <mxGeometry height="174" width="310" x="1402" y="266" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Optimizer API&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#D6EBFF;padding-top:4px;&quot;&gt;&lt;b&gt;FastAPI  /  Azure Functions&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Selects engines and streams files.&lt;br&gt;Verifies the owner’s identity and&lt;br&gt;records one decision per run.&lt;/div&gt;" c4Name="Optimizer API" c4Type="Container" c4Technology="FastAPI  /  Azure Functions" c4Description="Selects engines and streams files. Verifies the owner’s identity and records one decision per run." id="con-api">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontColor=#FFFFFF;fontSize=17;fillColor=#105EAF;strokeColor=#105EAF;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=20;" vertex="1">
+            <mxGeometry height="176" width="310" x="468" y="818" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#113D6F;padding-top:0px;&quot;&gt;&lt;b&gt;Metadata store&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#25588A;padding-top:4px;&quot;&gt;&lt;b&gt;Azure Cosmos DB&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#113D6F;padding-top:11px;&quot;&gt;Stores job data, run statistics,&lt;br&gt;decisions, reviewers and timestamps.&lt;/div&gt;" c4Name="Metadata store" c4Type="Container" c4Technology="Azure Cosmos DB" c4Description="Stores job data, run statistics, decisions, reviewers and timestamps." id="con-cosmos">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=12;fontFamily=Arial;fontColor=#113D6F;fontSize=17;fillColor=#DBEBFE;strokeColor=#6192C7;strokeWidth=1.6;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;" vertex="1">
+            <mxGeometry height="176" width="310" x="935" y="818" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Math Engine&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#D6EBFF;padding-top:4px;&quot;&gt;&lt;b&gt;Dedicated Azure VM (proposed)&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Reports its version and capabilities,&lt;br&gt;simulates spins, verifies results&lt;br&gt;and generates books.&lt;/div&gt;" c4Name="Math Engine" c4Type="Container" c4Technology="Dedicated Azure VM (proposed)" c4Description="Reports its version and capabilities, simulates spins, verifies results and generates books." id="con-math">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontColor=#FFFFFF;fontSize=17;fillColor=#105EAF;strokeColor=#105EAF;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=20;" vertex="1">
+            <mxGeometry height="176" width="310" x="1402" y="818" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:21px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;System Administrator&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#BDD8F2;padding-top:4px;&quot;&gt;&lt;b&gt;Person&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Investigates job failures&lt;br&gt;and service outages.&lt;/div&gt;" c4Name="System Administrator" c4Type="Person" c4Technology="" c4Description="Investigates job failures and service outages." id="con-admin">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=20;fontFamily=Arial;fontColor=#FFFFFF;fontSize=17;fillColor=#102F50;strokeColor=#102F50;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=52;" vertex="1">
+            <mxGeometry height="176" width="260" x="40" y="1396" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="con-admin-head" parent="con-admin" style="ellipse;html=1;fillColor=#102F50;strokeColor=#FFFFFF;strokeWidth=4;movable=0;resizable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="100" y="-42" as="geometry" />
+        </mxCell>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Telegram Bot API&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#E1E9F4;padding-top:4px;&quot;&gt;&lt;b&gt;External software system&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Shows job updates and run&lt;br&gt;summaries with Approve and&lt;br&gt;Reject buttons. Sends alerts.&lt;/div&gt;" c4Name="Telegram Bot API" c4Type="Software System" c4Technology="External software system" c4Description="Shows job updates and run summaries with Approve and Reject buttons. Sends alerts." id="con-telegram">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontColor=#FFFFFF;fontSize=17;fillColor=#485972;strokeColor=#485972;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=20;" vertex="1">
+            <mxGeometry height="176" width="310" x="468" y="1362" as="geometry" />
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Fetches pending runs and submits decisions via HTTPS" c4Technology="" label="&lt;div style=&quot;font-size:17px;color:#00756E;&quot;&gt;&lt;b&gt;Fetches pending runs and submits decisions via HTTPS&lt;/b&gt;&lt;/div&gt;" id="con-review">
+          <mxCell edge="1" parent="1" source="con-pi" style="edgeStyle=none;noEdgeStyle=1;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=0;entryX=0.09032258064516129;entryY=1;exitPerimeter=0;entryPerimeter=0;" target="con-api">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="23.5" as="offset" />
+              <Array as="points">
+                <mxPoint x="1557" y="1228" />
+                <mxPoint x="496" y="1228" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Job completion or failure" c4Technology="Run ID and failure reason" label="&lt;div style=&quot;font-size:17px;color:#00756E;&quot;&gt;&lt;b&gt;Job completion or failure&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#465F77;&quot;&gt;Run ID and failure reason&lt;/div&gt;" id="con-dev-updates">
+          <mxCell edge="1" parent="1" source="con-telegram" style="edgeStyle=none;noEdgeStyle=1;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.17613636363636365;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="con-dev">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="246" y="216" as="offset" />
+              <Array as="points">
+                <mxPoint x="382" y="1393" />
+                <mxPoint x="382" y="1308" />
+                <mxPoint x="16" y="1308" />
+                <mxPoint x="16" y="363" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Review pending run • RTP and volatility" c4Technology="Approve or Reject in Telegram" label="&lt;div style=&quot;font-size: 17px; color: rgb(0, 117, 110);&quot;&gt;&lt;b&gt;Review pending run (RTP and volatility)&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 16px; color: rgb(70, 95, 119);&quot;&gt;Approve or Reject in Telegram&lt;/div&gt;" id="con-owner-updates">
+          <mxCell edge="1" parent="1" source="con-telegram" style="edgeStyle=none;noEdgeStyle=1;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;startArrow=block;startFill=1;startSize=9;endArrow=block;endFill=1;endSize=9;exitX=0.3;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;" target="con-owner">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="112.5" as="offset" />
+              <Array as="points">
+                <mxPoint x="561" y="1259" />
+                <mxPoint x="170" y="1259" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#FFFFFF;padding-top:0px;&quot;&gt;&lt;b&gt;Monitoring agent&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#BFEDE6;padding-top:4px;&quot;&gt;&lt;b&gt;Raspberry Pi 4&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#FFFFFF;padding-top:11px;&quot;&gt;Monitors health, retries alerts and&lt;br&gt;relays the Telegram user ID, run ID&lt;br&gt;and decision to the API.&lt;/div&gt;" c4Name="Monitoring agent" c4Type="Container" c4Technology="Raspberry Pi 4" c4Description="Monitors health, retries alerts and relays the Telegram user ID, run ID and decision to the API." id="con-pi">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontColor=#FFFFFF;fontSize=17;fillColor=#006C67;strokeColor=#006C67;strokeWidth=1.6;rounded=1;absoluteArcSize=1;arcSize=20;" vertex="1">
+            <mxGeometry height="176" width="310" x="1402" y="1362" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;div style=&quot;font-size:22px;line-height:1.2;color:#064E4A;padding-top:0px;&quot;&gt;&lt;b&gt;Local alert queue&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#136660;padding-top:4px;&quot;&gt;&lt;b&gt;SQLite&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.2;color:#064E4A;padding-top:11px;&quot;&gt;Stores events and health&lt;br&gt;changes. Event IDs prevent&lt;br&gt;duplicate alerts on redelivery.&lt;/div&gt;" c4Name="Local alert queue" c4Type="Container" c4Technology="SQLite" c4Description="Stores events and health changes. Event IDs prevent duplicate alerts on redelivery." id="con-local">
+          <mxCell parent="1" style="whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;spacingTop=12;fontFamily=Arial;fontColor=#064E4A;fontSize=17;fillColor=#D7F2EC;strokeColor=#54A9A0;strokeWidth=1.6;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;" vertex="1">
+            <mxGeometry height="176" width="275" x="1869" y="1362" as="geometry" />
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Submits jobs" c4Technology="" label="&lt;div style=&quot;font-size:17px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Submits&lt;br&gt;jobs&lt;/b&gt;&lt;/div&gt;" id="con-r1">
+          <mxCell edge="1" parent="1" source="con-dev" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.28;entryX=0;entryY=0.367816;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-front">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-18" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Reviews metrics" c4Technology="" label="&lt;div style=&quot;font-size:17px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Reviews&lt;br&gt;metrics&lt;/b&gt;&lt;/div&gt;" id="con-r2">
+          <mxCell edge="1" parent="1" source="con-owner" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;entryX=0;entryY=0.833333;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-front">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint y="2" as="offset" />
+              <Array as="points">
+                <mxPoint x="382" y="855" />
+                <mxPoint x="382" y="411" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Account and API requests" c4Technology="HTTPS / JSON" label="&lt;div style=&quot;font-size:17px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Account and API requests&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;HTTPS / JSON&lt;/div&gt;" id="con-r3">
+          <mxCell edge="1" parent="1" source="con-front" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-gateway">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Routes sign-up / login" c4Technology="HTTPS / JSON" label="&lt;div style=&quot;font-size:16px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Routes&lt;br&gt;sign-up / login&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;HTTPS / JSON&lt;/div&gt;" id="con-r7">
+          <mxCell edge="1" parent="1" source="con-gateway" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.194805;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-auth">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint y="22" as="offset" />
+              <Array as="points">
+                <mxPoint x="856" y="580" />
+                <mxPoint x="856" y="353" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Manages accounts" c4Technology="SQL / TLS" label="&lt;div style=&quot;font-size:16px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Manages&lt;br&gt;accounts&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;SQL / TLS&lt;/div&gt;" id="con-r19">
+          <mxCell edge="1" parent="1" source="con-auth" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-users">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="API calls" c4Technology="HTTP trigger / JWT" label="&lt;div style=&quot;font-size:17px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;API calls&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;HTTP trigger / JWT&lt;/div&gt;" id="con-r6">
+          <mxCell edge="1" parent="1" source="con-gateway" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0.4;exitY=1;entryX=0.4;entryY=0;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-api">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Reads private artifacts" c4Technology="Managed identity" label="&lt;div style=&quot;font-size: 16px; line-height: 1.2; color: rgb(65, 97, 127); padding-top: 0px;&quot;&gt;&lt;b&gt;Reads/writes private&lt;br&gt;artifacts&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 15px; line-height: 1.2; color: rgb(70, 95, 119); padding-top: 2px;&quot;&gt;Managed identity&lt;/div&gt;" id="con-r4">
+          <mxCell edge="1" parent="1" source="con-api" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0.748387;exitY=0;entryX=0;entryY=0.402299;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-blob">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="20" y="-72" as="offset" />
+              <Array as="points">
+                <mxPoint x="700" y="728" />
+                <mxPoint x="856" y="728" />
+                <mxPoint x="856" y="600" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Dispatches jobs asynchronously" c4Technology="" label="&lt;div style=&quot;font-size:17px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Dispatches jobs asynchronously&lt;/b&gt;&lt;/div&gt;" id="con-r5">
+          <mxCell edge="1" parent="1" source="con-api" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0.896774;exitY=0;entryX=0.212903;entryY=1;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-worker">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="10" as="offset" />
+              <Array as="points">
+                <mxPoint x="746" y="754" />
+                <mxPoint x="1468" y="754" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Stores jobs and decisions" c4Technology="" label="&lt;div style=&quot;font-size:17px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Stores jobs&lt;br&gt;and decisions&lt;/b&gt;&lt;/div&gt;" id="con-r8">
+          <mxCell edge="1" parent="1" source="con-api" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-cosmos">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Writes status and summaries" c4Technology="" label="&lt;div style=&quot;font-size:16px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Writes status&lt;br&gt;and summaries&lt;/b&gt;&lt;/div&gt;" id="con-r9">
+          <mxCell edge="1" parent="1" source="con-worker" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-cosmos">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-63" y="59" as="offset" />
+              <Array as="points">
+                <mxPoint x="1557" y="790" />
+                <mxPoint x="1323" y="790" />
+                <mxPoint x="1323" y="906" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Reads inputs, writes files" c4Technology="" label="&lt;div style=&quot;font-size:17px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Reads inputs,&lt;br&gt;writes files&lt;/b&gt;&lt;/div&gt;" id="con-r10">
+          <mxCell edge="1" parent="1" source="con-worker" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-blob">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Discovers engine identity, version and supported capabilities" c4Technology="Versioned gRPC contract" label="&lt;div style=&quot;font-size:17px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Discovers engine identity, version and supported capabilities&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;Versioned gRPC contract&lt;/div&gt;" id="con-r11">
+          <mxCell edge="1" parent="1" source="con-api" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0.774194;exitY=1;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-math">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-0.5" as="offset" />
+              <Array as="points">
+                <mxPoint x="708" y="1062" />
+                <mxPoint x="1557" y="1062" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Calls selected engine" c4Technology="gRPC" label="&lt;div style=&quot;font-size:17px;line-height:1.2;color:#41617F;padding-top:0px;&quot;&gt;&lt;b&gt;Calls selected&lt;br&gt;engine&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;gRPC&lt;/div&gt;" id="con-r12">
+          <mxCell edge="1" parent="1" source="con-worker" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#41617F;strokeColor=#41617F;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0.806452;exitY=1;entryX=0.806452;entryY=0;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-math">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint y="-2" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Publishes completion or failure" c4Technology="MQTT / JSON" label="&lt;div style=&quot;font-size:16px;line-height:1.2;color:#00756E;padding-top:0px;&quot;&gt;&lt;b&gt;Publishes&lt;br&gt;completion&lt;br&gt;or failure&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;MQTT / JSON&lt;/div&gt;" id="con-r13">
+          <mxCell edge="1" parent="1" source="con-worker" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-mqtt">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Delivers job events to the Pi’s subscription" c4Technology="MQTT over TLS  /  QoS 1" label="&lt;div style=&quot;font-size:17px;line-height:1.2;color:#00756E;padding-top:0px;&quot;&gt;&lt;b&gt;Delivers job events&lt;br&gt;to the Pi’s subscription&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;MQTT over TLS  /  QoS 1&lt;/div&gt;" id="con-r14">
+          <mxCell edge="1" parent="1" source="con-mqtt" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#F5F9FE;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0.498182;exitY=1;entryX=0.8;entryY=0;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-pi">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="23" y="-262" as="offset" />
+              <Array as="points">
+                <mxPoint x="2006" y="1188" />
+                <mxPoint x="1650" y="1188" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Checks selected service health endpoints" c4Technology="" label="&lt;div style=&quot;font-size:17px;line-height:1.2;color:#00756E;padding-top:0px;&quot;&gt;&lt;b&gt;Checks selected service health endpoints&lt;/b&gt;&lt;/div&gt;" id="con-r16">
+          <mxCell edge="1" parent="1" source="con-pi" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0.212903;exitY=0;entryX=0.066286;entryY=1;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;dashed=1;dashPattern=5 4;" target="boundary">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-55" as="offset" />
+              <Array as="points">
+                <mxPoint x="1468" y="1188" />
+                <mxPoint x="546" y="1188" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Queues and retrieves alerts" c4Technology="" label="&lt;div style=&quot;font-size:16px;line-height:1.2;color:#00756E;padding-top:0px;&quot;&gt;&lt;b&gt;Queues and&lt;br&gt;retrieves alerts&lt;/b&gt;&lt;/div&gt;" id="con-r17">
+          <mxCell edge="1" parent="1" source="con-pi" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#F0FAF8;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;startArrow=block;startFill=1;startSize=9;" target="con-local">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Sends alerts and summaries, polls for decisions" c4Technology="HTTPS  /  Bot API" label="&lt;div style=&quot;font-size:17px;line-height:1.2;color:#00756E;padding-top:0px;&quot;&gt;&lt;b&gt;Sends alerts and summaries, polls for decisions&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.2;color:#465F77;padding-top:2px;&quot;&gt;HTTPS  /  Bot API&lt;/div&gt;" id="con-r15">
+          <mxCell edge="1" parent="1" source="con-pi" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="con-telegram">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object c4Type="Relationship" c4Description="Service alerts" c4Technology="" label="&lt;div style=&quot;font-size:17px;color:#00756E;&quot;&gt;&lt;b&gt;Service&lt;br&gt;alerts&lt;/b&gt;&lt;/div&gt;" id="con-r18">
+          <mxCell edge="1" parent="1" source="con-telegram" style="edgeStyle=none;noEdgeStyle=1;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#00756E;strokeColor=#00756E;labelBackgroundColor=#FFFFFF;strokeWidth=2.4;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.6931818181818182;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="con-admin">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
